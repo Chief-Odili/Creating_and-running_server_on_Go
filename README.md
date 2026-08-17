@@ -2,20 +2,20 @@
 
 A lightweight, high-performance HTTP backend server built using the Go programming language.
 
-## 🚀 Features
+##  Features
 
 - **Fast & Scalable:** Leverages Go's native net/http package and concurrency model.
 - **RESTful API:** Clean routing infrastructure for standard backend operations.
 - **Environment Driven:** Configuration managed via environment variables.
 
-## 🛠️ Prerequisites
+##  Prerequisites
 
 Before running this project, ensure you have the following installed:
 
 - **Go** (version 1.20 or higher)
 - **Git**
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 1. **Clone the repository:**
 
@@ -29,7 +29,7 @@ Before running this project, ensure you have the following installed:
    go mod download
    ```
 
-## ⚙️ Running the Server
+##  Running the Server
 
 To start the server locally in development mode, run:
 
@@ -39,13 +39,13 @@ go run main.go
 
 The server should now be running locally at `http://localhost:8080` (or your configured port).
 
-## 🛣️ API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description                    |
 | :----- | :------- | :----------------------------- |
 | `GET`  | `/`      | Health check / Welcome message |
 
-## 🧪 Testing
+##  Testing
 
 To test your API endpoints using `curl`, open a new terminal window and run:
 
@@ -53,6 +53,4 @@ To test your API endpoints using `curl`, open a new terminal window and run:
 curl http://localhost:8080/
 ```
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
